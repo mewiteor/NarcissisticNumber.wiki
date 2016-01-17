@@ -1,4 +1,4 @@
-#Narcissistic numbers in various bases.
+#Narcissistic numbers in various bases
 
 + base-2
 
