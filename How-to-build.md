@@ -1,4 +1,4 @@
-##1. Download and Install CMake
+##1. Download and install CMake
 Download CMake from [here](https://cmake.org/download/).
 Then install it.
 
