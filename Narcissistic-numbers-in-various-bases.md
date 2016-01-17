@@ -1,33 +1,29 @@
-#Narcissistic numbers in various bases
++ [Base 2 narcissistic numbers](https://github.com/mewiteor/NarcissisticNumber/wiki/Base-2-narcissistic-numbers)
 
-+ base-2
++ [Base 3 narcissistic numbers](https://github.com/mewiteor/NarcissisticNumber/wiki/Base-3-narcissistic-numbers)
 
-+ base-3
++ [Base 4 narcissistic numbers](https://github.com/mewiteor/NarcissisticNumber/wiki/Base-4-narcissistic-numbers)
 
-+ base-4
++ [Base 5 narcissistic numbers](https://github.com/mewiteor/NarcissisticNumber/wiki/Base-5-narcissistic-numbers)
 
-+ base-5
++ [Base 6 narcissistic numbers](https://github.com/mewiteor/NarcissisticNumber/wiki/Base-6-narcissistic-numbers)
 
-+ base-6
++ [Base 7 narcissistic numbers](https://github.com/mewiteor/NarcissisticNumber/wiki/Base-7-narcissistic-numbers)
 
-+ base-7
++ [Base 8 narcissistic numbers](https://github.com/mewiteor/NarcissisticNumber/wiki/Base-8-narcissistic-numbers)
 
-+ base-8
++ [Base 9 narcissistic numbers](https://github.com/mewiteor/NarcissisticNumber/wiki/Base-9-narcissistic-numbers)
 
-+ base-9
++ [Base 10 narcissistic numbers](https://github.com/mewiteor/NarcissisticNumber/wiki/Base-10-narcissistic-numbers)
 
-+ base-10
++ [Base 11 narcissistic numbers](https://github.com/mewiteor/NarcissisticNumber/wiki/Base-11-narcissistic-numbers)
 
-+ base-11
++ [Base 12 narcissistic numbers](https://github.com/mewiteor/NarcissisticNumber/wiki/Base-12-narcissistic-numbers)
 
-+ base-12
++ [Base 13 narcissistic numbers](https://github.com/mewiteor/NarcissisticNumber/wiki/Base-13-narcissistic-numbers)
 
-+ base-13
++ [Base 14 narcissistic numbers](https://github.com/mewiteor/NarcissisticNumber/wiki/Base-14-narcissistic-numbers)
 
-+ base-14
++ [Base 15 narcissistic numbers](https://github.com/mewiteor/NarcissisticNumber/wiki/Base-15-narcissistic-numbers)
 
-+ base-15
-
-+ base-16
-
-
++ [Base 16 narcissistic numbers](https://github.com/mewiteor/NarcissisticNumber/wiki/Base-16-narcissistic-numbers)
