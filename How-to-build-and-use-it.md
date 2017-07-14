@@ -1,9 +1,10 @@
-#How to build it?
-##1. Download and install CMake
+# How to build it?
+
+## 1. Download and install CMake
 Download CMake from [here](https://cmake.org/download/).
 Then install it.
 
-##2. Build the project with CMake
+## 2. Build the project with CMake
 ### In Windows
 Use nmake(you need load the compile environment by running the "vcvarsall.bat"):
 ```shell
