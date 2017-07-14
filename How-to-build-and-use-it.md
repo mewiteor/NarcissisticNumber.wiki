@@ -33,7 +33,7 @@ cmake -G "Unix Makefiles" -D CMAKE_BUILD_TYPE=Release ..
 make
 ```
 
-#How to use it?
+# How to use it?
 The Normal Mode:
 ```NarNum n <base>```
 
